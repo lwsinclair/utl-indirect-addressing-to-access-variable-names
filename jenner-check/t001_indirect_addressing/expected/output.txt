@@ -1,0 +1,7 @@
+
+  Obs            CLASS_LIST  SUBJECT  ROGER  MARY  MIKE  MARK  TOTAL
+-----  --------------------  -------  -----  ----  ----  ----  -----
+    1  ROGER,MARY,MIKE,MARK  Math         1     1     1     1      4
+    2  ROGER,MARY            History      1     1     .     .      2
+    3  MARK                  Music        .     .     .     1      1
+

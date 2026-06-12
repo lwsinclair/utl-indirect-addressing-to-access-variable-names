@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_indirect_addressing",
+  "source_file": "utl-indirect-addressing-to-access-variable-names.sas",
+  "source_blob_sha": "7fb6cf26e728073ff7ea8431e9be8fa9ce09d22d",
+  "source_commit": "29d4f18793a922d9d4a458a4f4c244552757587f",
+  "tier": "real_data",
+  "notes": "Self-contained script using VNAME() with array indexing to build student enrollment lists per subject; inline DATALINES, no external deps; no edits needed beyond adding proc print for visible output"
+}
